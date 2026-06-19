@@ -1,0 +1,6 @@
+{
+  "name": "AttendTrack - Smart Attendance Calculator",
+  "description": "A precise attendance calculator for students to track lectures, calculate percentages, and manage attendance for multiple students with error validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
